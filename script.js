@@ -36,7 +36,7 @@ async function carregarProdutos() {
         mensagemVazia.hidden = true
         //Renderizar
         produtos.forEach(produto => {
-            criarCard(produto.nome, produto.categoria, produto.descricao, produto.marca, produto.preco, produto.quantidade, produto.imagem_url, produto.data_lancamento, produto.condicao, produto.destaque, produto.data_cadastro)
+            criarCard(produto.id ,produto.nome, produto.categoria, produto.descricao, produto.marca, produto.preco, produto.quantidade, produto.imagem_url, produto.data_lancamento, produto.condicao, produto.destaque, produto.data_cadastro)
         })
     } catch (erro) {
         console.error("Erro ao carregar produtos:", erro)
@@ -58,17 +58,17 @@ form.addEventListener("submit", async (evento) => {
 //Cadastrar novo disco (post)
 async function cadastrarProduto() {
     const novoProduto = {
-        nome: document.getElementById("produto").value.trim(),
+        nome: document.getElementById("nome").value.trim(),
         categoria: document.getElementById("categoria").value.trim(),
         descricao: document.getElementById("descricao").value.trim(),
         marca: document.getElementById("marca").value.trim(),
         preco: Number(document.getElementById("preco").value),
         quantidade: Number(document.getElementById("quantidade").value),
-        imagem: document.getElementById("imagem").value.trim(),
-        data_lancamento: Number(document.getElementById("data_lancamento").value),
+        imagem_url: document.getElementById("imagem").value.trim(),
+        data_lancamento: document.getElementById("data_lancamento").value,
         condicao: document.getElementById("condicao").value.trim(),
-        destaque: document.getElementById("destaque").value.trim(),
-        data_cadastro: Number(document.getElementById("data_cadastro").value)
+        destaque: document.getElementById("destaque").value === "true",
+
     }
     try {
         const resposta = await fetch(API_URL + '/cadastrar', {
@@ -93,17 +93,16 @@ async function cadastrarProduto() {
 
 async function atualizarProduto(id) {
     const produtoAtualizado = {
-        nome: document.getElementById("produto").value.trim(),
+        nome: document.getElementById("nome").value.trim(),
         categoria: document.getElementById("categoria").value.trim(),
         descricao: document.getElementById("descricao").value.trim(),
         marca: document.getElementById("marca").value.trim(),
         preco: Number(document.getElementById("preco").value),
         quantidade: Number(document.getElementById("quantidade").value),
-        imagem: document.getElementById("imagem").value.trim(),
-        data_lancamento: Number(document.getElementById("data_lancamento").value),
+        imagem_url: document.getElementById("imagem").value.trim(),
+        data_lancamento: document.getElementById("data_lancamento").value,
         condicao: document.getElementById("condicao").value.trim(),
-        destaque: document.getElementById("destaque").value.trim(),
-        data_cadastro: Number(document.getElementById("data_cadastro").value)
+        destaque: document.getElementById("destaque").value === "true",
     }
     try{
         const resposta = await fetch(API_URL + '/atualizar/'+ id,{
@@ -189,17 +188,16 @@ function criarCard(id, nome, categoria, descricao, marca, preco, quantidade, ima
     //Função ao clicar
     btnEditar.addEventListener("click",() => {
         idEditando = id
-        document.getElementById("produto").value = nome
+        document.getElementById("nome").value = nome
         document.getElementById("categoria").value = categoria
         document.getElementById("descricao").value = descricao
         document.getElementById("marca").value = marca
         document.getElementById("preco").value = preco
         document.getElementById("quantidade").value = quantidade
         document.getElementById("imagem").value = imagem_url
-        document.getElementById("data_lancamento").value = data_lancamento
+        document.getElementById("data_lancamento").split('T')[0] = data_lancamento
         document.getElementById("condicao").value = condicao
         document.getElementById("destaque").value = destaque
-        document.getElementById("data_cadastro").value = data_cadastro
         modal.showModal()
     })
 

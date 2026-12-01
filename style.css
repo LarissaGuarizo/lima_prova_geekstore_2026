@@ -1,5 +1,10 @@
+header{
+background-color: #2c233e;
+padding: 25px;
+color:#ccc3b9
+}
 
-titulo-secao{
+.titulo-secao{
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -11,7 +16,7 @@ titulo-secao{
     margin-bottom: 8px;
 }
 .titulo-secao p{
-    color:#ddd9dc;
+    color:#ffffff;
 }
 button{
     border: none;
@@ -23,7 +28,7 @@ button{
     cursor:pointer;
 }
 button:hover{
-    background: #2c233e;
+    background: #34184a;
 }
 .listar-discos{
     display:grid;
@@ -109,3 +114,10 @@ button.cancelar:hover{
     object-fit: cover;
     display: block;
 }
+
+ h2{
+    color:#ccc3b9
+ }
+ h1{
+    background-color: #2c233e;
+ }
