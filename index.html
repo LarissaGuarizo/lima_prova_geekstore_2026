@@ -1,56 +1,61 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Catálogo GeekStore</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header>Nosso Catálogo</header>
-    <main class = "container">
-        <div class = "titulo-secao">
+    <main class="container">
+        <div class="titulo-secao">
             <div>
-                <h2>Nosso catalogo</h2>
+                <h2>Nosso catálogo</h2>
                 <p>Conheça os nossos produtos disponíveis</p>
             </div>
             <button id="btnCadastrar" type="button">+ Cadastrar Produto</button>
         </div>
-        <section id="listarProduto" class="listar-produtos">
+
+        <section id="listarProdutos" class="listar-produtos">
             <p id="mensagemVazia">Nenhum produto cadastrado</p>
         </section>
 
-<dialog id="Cadastro">
-        <h2>Novo produto</h2>
-        <form id="formProduto">
-            <label for="produto">Nome do produto</label>
-            <input type="text" id="nome" required>
-            <label for="categoria">Categoria do produto</label>
-            <input type="text" id="categoria" required>
-            <label for="descricao">Descrição do produto</label>
-            <input type="text" id="descricao" required>
-            <label for="marca">Marca do produto</label>
-            <input type="text" id="marca" placeholder="nome da marca" required>
-            <label for="preco">Preço (R$)</label>
-            <input type="number" id="preco" min="0.01" step="0.01"required>
-            <label for="quantidade">Quantidade de produtos</label>
-            <input type="number" id="quantidade" min="0.01" step="0.01"required>
-            <label for="imagem">URL da imagem do produto</label>
-            <input type="url" id="imagem" placeholder="https://site.com/capa.jpg" required>
-            <label for="data">Data de lançamento</label>
-            <input type="datetime" id="data" placeholder="data de lançamento" required>
-            <label for="condicao">Condição do produto</label>
-            <input type="text" id="condicao" placeholder="condição do produto" required>
-            <label for="destaque">Destaque do produto</label>
-            <input type="text" id="destaque" required>
-            <label for="data">Data de cadastro</label>
-            <input type="datetime" id="data" placeholder="data de cadastro" required>
+        <dialog id="modalCadastro">
+            <h2>Novo produto</h2>
+            <form id="formProduto">
+                <label for="nome">Nome do produto</label>
+                <input type="text" id="nome" required>
+                <label for="categoria">Categoria do produto</label>
+                <input type="text" id="categoria" required>
+                <label for="descricao">Descrição do produto</label>
+                <input type="text" id="descricao" required>
+                <label for="marca">Marca do produto</label>
+                <input type="text" id="marca" placeholder="Nome da marca" required>
+                <label for="preco">Preço (R$)</label>
+                <input type="number" id="preco" min="0.01" step="0.01" required>
+                <label for="quantidade">Quantidade de produtos</label>
+                <input type="number" id="quantidade" min="1" step="1" required>
+                <label for="imagem">URL da imagem do produto</label>
+                <input type="url" id="imagem" placeholder="https://site.com/capa.jpg" required>
+                <label for="data_lancamento">Data de lançamento</label>
+                <input type="date" id="data_lancamento" required>
+                <label for="condicao">Condição do produto</label>
+                <input type="text" id="condicao" placeholder="Novo ou Usado" required>
+                <label for="destaque">Destaque do produto</label>
+                <select id="destaque">
+                    <option value="false">Não</option>
+                    <option value="true">Sim</option>
+                </select>
 
-            <div class = "acoes">
-                <button type="button" id="btnCancelar" class="cancelar">Cancelar</button>
-                <button type="submit">Salvar produto</button>
-            </div>
-        </form>
-    </dialog>    
+                <div class="acoes">
+                    <button type="button" id="btnCancelar" class="cancelar">Cancelar</button>
+                    <button type="submit">Salvar produto</button>
+                </div>
+            </form>
+        </dialog>
+    </main>
+
+    <script src="script.js"></script>
 </body>
 </html>
