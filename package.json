@@ -1,0 +1,19 @@
+{
+  "name": "geekstore_lima_prova",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "dev": "--watch node server.js",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "LarissaGuarizo",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.3.0",
+    "mysql2": "^3.26.0"
+  }
+}
