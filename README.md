@@ -1,4 +1,4 @@
- GeekStore
+ ## GeekStore
 
 Projeto de uma loja virtual de produtos geek, desenvolvido como atividade acadêmica de desenvolvimento web.
 
@@ -12,7 +12,7 @@ O wireframe abaixo representa o planejamento visual e a estrutura da aplicação
 <img src="./wireframe.png" alt="Wireframe original do projeto GeekStore" width="800">
 </p>
 
- Funcionalidades
+## Funcionalidades
 Cadastro de produtos.
 Listagem de produtos.
 Edição de produtos.
@@ -22,7 +22,7 @@ Organização de produtos por categoria.
 Exibição de imagens.
 Identificação de produtos em destaque.
 Integração com banco de dados MySQL.
- Tecnologias utilizadas
+## Tecnologias utilizadas
 HTML5
 CSS3
 JavaScript
@@ -30,7 +30,7 @@ Node.js
 Express
 MySQL
 MySQL2
- Estrutura do projeto
+## Estrutura do projeto
 text
 lima_prova_geekstore_2026/
 │
@@ -43,7 +43,7 @@ lima_prova_geekstore_2026/
 ├── package.json
 └── README.md
 
- Como executar o projeto
+## Como executar o projeto
 1. Clonar o repositório
 bash
 git clone https://github.com/LarissaGuarizo/lima_prova_geekstore_2026.git
@@ -68,7 +68,7 @@ npm run dev
 
 Utilize o Live Server do VS Code para abrir o arquivo index.html no navegador.
 
-Banco de dados
+ Banco de dados
 
 O projeto utiliza o MySQL para armazenar os dados dos produtos.
 
@@ -86,10 +86,4 @@ Data de lançamento;
 Condição;
 Destaque;
 Data de cadastro.
-Desenvolvedora
-
-Larissa Guarizo
-
-Projeto desenvolvido como atividade acadêmica, com o objetivo de aplicar conhecimentos de desenvolvimento web, operações CRUD, integração com banco de dados e construção de interfaces.
-
- GeekStore — O universo geek em um só lugar!
+iverso geek em um só lugar!
