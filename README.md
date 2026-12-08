@@ -31,7 +31,6 @@ Express
 MySQL
 MySQL2
 ## Estrutura do projeto
-text
 lima_prova_geekstore_2026/
 │
 ├── index.html
