@@ -31,17 +31,26 @@ Express
 MySQL
 MySQL2
 ## Estrutura do projeto
-lima_prova_geekstore_2026/
-│
-├── index.html
-├── style.css
-├── script.js
-├── server.js
-├── schema.sql
-├── wireframe.png
-├── package.json
-└── README.md
 
+``
+lima_prova_geekstore_2026/
+
+├── index.html
+
+├── style.css
+
+├── script.js
+
+├── server.js
+
+├── schema.sql
+
+├── wireframe.png
+
+├── package.json
+
+└── README.md
+``
 ## Como executar o projeto
 1. Clonar o repositório
 bash
